@@ -1,0 +1,42 @@
+{
+  "nombre": "Ruwa",
+  "dominio": "https://ruwa.com.ar",
+  "descripcion": "Estudio creativo en Buenos Aires: diseño, video y motion para marcas que se mueven.",
+  "lema": ["Pensamos la idea.", "La hacemos visible."],
+  "kicker": "Diseño · Video · Motion",
+  "showreel": {
+    "horizontal": "Reel 1/Reel Ruwa 36s v4 - Horizontal.mp4",
+    "vertical": "Reel 1/Reel Ruwa 36s v4 - Vertical.mp4",
+    "kinetico": "Servicios Ruwa/20 Reel kinetico sin footage - Ruwa.mp4"
+  },
+  "contacto": {
+    "whatsapp": "5491140367111",
+    "whatsapp_texto": "+54 9 11 4036-7111",
+    "instagram": "ruwamkt",
+    "ciudad": "Buenos Aires, Argentina",
+    "mensaje": "Hola Ruwa, quiero contarles una idea."
+  },
+  "servicios": [
+    {"icono": "pen", "nombre": "Diseño", "texto": "Key visuals, piezas para redes y sistemas visuales que hacen que tu marca se reconozca."},
+    {"icono": "cam", "nombre": "Video", "texto": "Rodaje, edición y color. Videos de producto, institucionales y para lanzamientos."},
+    {"icono": "spark", "nombre": "Motion", "texto": "Animamos logos, interfaces y textos para que la idea se entienda en segundos."},
+    {"icono": "waves", "nombre": "Eventos", "texto": "Cobertura, stands, pantallas y contenido para que la marca se viva en persona."},
+    {"icono": "nodes", "nombre": "Redes", "texto": "Reels, historias y posteos pensados para cada formato y cada red."},
+    {"icono": "ai", "nombre": "Video con IA", "texto": "Escenas, productos y voces creadas con inteligencia artificial, con criterio de diseño."}
+  ],
+  "pasos": [
+    {"n": "01", "titulo": "Entendemos la marca", "texto": "Qué vendés, a quién le hablás y qué te diferencia. De ahí sale la estética y los temas."},
+    {"n": "02", "titulo": "Pensamos la idea", "texto": "Guion, storyboard y dirección de arte antes de producir una sola pieza."},
+    {"n": "03", "titulo": "Diseñamos y producimos", "texto": "Diseño, rodaje, edición y motion con un mismo criterio visual."},
+    {"n": "04", "titulo": "La ponemos en movimiento", "texto": "Entregamos cada pieza adaptada a su formato: redes, pantallas y eventos."}
+  ],
+  "packs": {
+    "titulo": "Packs de contenido para redes",
+    "texto": "Diseño, edición de reels, videos con IA, voz IA, subtítulos y motion todos los meses, para que tu marca tenga presencia constante y una estética propia.",
+    "lista": [
+      {"nombre": "Esencial", "texto": "Diseño y edición con tu material."},
+      {"nombre": "Avanzado", "texto": "Más reels, guiones y estrategia.", "destacado": true},
+      {"nombre": "Premium", "texto": "Motion, logo animado y video de marca."}
+    ]
+  }
+}

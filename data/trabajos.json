@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "gointegro-rewards",
+    "titulo": "Rewards",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Motion",
+      "Video"
+    ],
+    "descripcion": "Pieza de lanzamiento animada para presentar la plataforma de premios.",
+    "fuente": "GO/Videos/Rewards-es-16x9.mp4",
+    "poster_t": 3,
+    "destacado": true
+  },
+  {
+    "slug": "gointegro-calendar",
+    "titulo": "Calendar",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Video",
+      "Motion"
+    ],
+    "descripcion": "Edición y motion para presentar cada función del calendario.",
+    "fuente": "GO/Videos/Calendar-es-16x9.mp4",
+    "poster_t": 6,
+    "destacado": true
+  },
+  {
+    "slug": "gointegro-reconocimientos",
+    "titulo": "Reconocimientos",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Video",
+      "Motion"
+    ],
+    "descripcion": "Relato, edición y motion para explicar el producto de punta a punta.",
+    "fuente": "GO/Videos/3-prueba-efectos-v2-es-16x9.mp4",
+    "poster_t": 2,
+    "destacado": false
+  },
+  {
+    "slug": "gointegro-recibos",
+    "titulo": "Recibos de sueldo",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Video"
+    ],
+    "descripcion": "Un video para contar el paso del recibo en papel a la app.",
+    "fuente": "GO/Videos/Recibos de sueldo-es-16x9.mp4",
+    "poster_t": 12,
+    "destacado": false
+  },
+  {
+    "slug": "gointegro-vacaciones",
+    "titulo": "Vacaciones",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Video"
+    ],
+    "descripcion": "Vacaciones y licencias contadas como una historia en 30 segundos.",
+    "fuente": "GO/Videos/Vacaciones-es-16x9.mp4",
+    "poster_t": 5,
+    "destacado": false
+  },
+  {
+    "slug": "gointegro-news",
+    "titulo": "News App",
+    "cliente": "GOintegro",
+    "categorias": [
+      "Motion",
+      "Redes"
+    ],
+    "descripcion": "Lanzamiento en versiones horizontal y vertical para cada canal.",
+    "fuente": "GO/Videos/news-app-es-16x9-sin-titulos.mp4",
+    "poster_t": 8,
+    "destacado": false
+  },
+  {
+    "slug": "sports-play-lanzamiento",
+    "titulo": "Lanzamiento",
+    "cliente": "Sports Play",
+    "categorias": [
+      "Motion",
+      "Diseño",
+      "Redes"
+    ],
+    "descripcion": "Video vertical de lanzamiento: gamification, comunicación y premios en un solo relato.",
+    "fuente": "Sports Play/Videos/Video Sports Play Esp.mp4",
+    "poster_t": 8,
+    "destacado": true
+  },
+  {
+    "slug": "sports-play-podio",
+    "titulo": "Tu camino al podio",
+    "cliente": "Sports Play",
+    "categorias": [
+      "Video",
+      "Motion"
+    ],
+    "descripcion": "Tutorial en pantalla para explicar cómo jugar, paso a paso.",
+    "fuente": "Sports Play/Videos/Video Sports Play Podio.mp4",
+    "poster_t": 7,
+    "destacado": false
+  },
+  {
+    "slug": "edenred-colombia",
+    "titulo": "Soluciones Colombia",
+    "cliente": "Edenred",
+    "categorias": [
+      "Video",
+      "Motion"
+    ],
+    "descripcion": "Edición y motion para presentar las tarjetas y la plataforma en Colombia.",
+    "fuente": "Edenred/Videos/GOintegro Edenred Colombia.mp4",
+    "poster_t": 40,
+    "destacado": true
+  },
+  {
+    "slug": "uncharted-4",
+    "titulo": "Lanzamiento Uncharted 4",
+    "cliente": "Evento",
+    "categorias": [
+      "Eventos",
+      "Video"
+    ],
+    "descripcion": "Cámara y edición de video del evento de lanzamiento.",
+    "fuente": "Reel 1/Cámara y edición de video, Lanzamiento Uncharted 4 (720p_30fps_H264-192kbit_AAC).mp4",
+    "poster_t": 16,
+    "destacado": true
+  },
+  {
+    "slug": "comic-con-2018",
+    "titulo": "Comic Con 2018",
+    "cliente": "Evento",
+    "categorias": [
+      "Eventos",
+      "Video"
+    ],
+    "descripcion": "Cobertura en video de la convención: stands, invitados y público.",
+    "fuente": "Reel 1/Comic Con Mayo 2018 (1080p_60fps_H264-128kbit_AAC).mp4",
+    "poster_t": 53,
+    "destacado": false
+  },
+  {
+    "slug": "hyperx",
+    "titulo": "Presentación de productos",
+    "cliente": "HyperX",
+    "categorias": [
+      "Video",
+      "Motion"
+    ],
+    "descripcion": "Video de presentación de productos con motion y ritmo de lanzamiento.",
+    "fuente": "Reel 1/Presentacion de productos Hyperx (1080p_30fps_H264-128kbit_AAC).mp4",
+    "poster_t": 27,
+    "destacado": false
+  }
+]
