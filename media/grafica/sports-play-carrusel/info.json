@@ -1,0 +1,41 @@
+{
+ "fuentes": [
+  "Sports Play/Carrousel/Carrousel Esp 1.jpg",
+  "Sports Play/Carrousel/Carrousel Esp 2.jpg",
+  "Sports Play/Carrousel/Carrousel Esp 3.jpg",
+  "Sports Play/Carrousel/Carrousel Esp 4.jpg",
+  "Sports Play/Carrousel/Carrousel Esp 5.jpg"
+ ],
+ "imagenes": [
+  {
+   "img": "01.webp",
+   "thumb": "01-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "02.webp",
+   "thumb": "02-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "03.webp",
+   "thumb": "03-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "04.webp",
+   "thumb": "04-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "05.webp",
+   "thumb": "05-t.webp",
+   "w": 1080,
+   "h": 1080
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fuentes": [
+  "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-03.png",
+  "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-04.png",
+  "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-05.png",
+  "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-06.png"
+ ],
+ "imagenes": [
+  {
+   "img": "01.webp",
+   "thumb": "01-t.webp",
+   "w": 708,
+   "h": 1083
+  },
+  {
+   "img": "02.webp",
+   "thumb": "02-t.webp",
+   "w": 708,
+   "h": 1083
+  },
+  {
+   "img": "03.webp",
+   "thumb": "03-t.webp",
+   "w": 708,
+   "h": 1083
+  },
+  {
+   "img": "04.webp",
+   "thumb": "04-t.webp",
+   "w": 708,
+   "h": 1083
+  }
+ ]
+}

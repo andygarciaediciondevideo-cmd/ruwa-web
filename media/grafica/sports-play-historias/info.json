@@ -1,0 +1,62 @@
+{
+ "fuentes": [
+  "Sports Play/Historias/Semana 1 Instagram Esp V1.jpg",
+  "Sports Play/Historias/Semana 1 Instagram Esp V2.jpg",
+  "Sports Play/Historias/Semana 1 Instagram Esp V3.jpg",
+  "Sports Play/Historias/Semana 1 Instagram Esp V4.jpg",
+  "Sports Play/Historias/Semana 2 Instagram Esp V1.jpg",
+  "Sports Play/Historias/Sports Play Historia 3 Esp.jpg",
+  "Sports Play/Historias/Portada Video SPORTS.jpg",
+  "Sports Play/Imagenes/Video Semana 3 Esp 4.jpg"
+ ],
+ "imagenes": [
+  {
+   "img": "01.webp",
+   "thumb": "01-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "02.webp",
+   "thumb": "02-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "03.webp",
+   "thumb": "03-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "04.webp",
+   "thumb": "04-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "05.webp",
+   "thumb": "05-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "06.webp",
+   "thumb": "06-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "07.webp",
+   "thumb": "07-t.webp",
+   "w": 1012,
+   "h": 1800
+  },
+  {
+   "img": "08.webp",
+   "thumb": "08-t.webp",
+   "w": 1012,
+   "h": 1800
+  }
+ ]
+}

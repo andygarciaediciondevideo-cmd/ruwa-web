@@ -1,56 +1,32 @@
-WEB DE RUWA · generador
-=======================
+WEB DE RUWA
+===========
 
-Qué hay en esta carpeta
-  data/site.json       Textos de la web: lema, servicios, pasos, packs y contacto.
-  data/trabajos.json   Lista de trabajos. Cada uno con título, cliente, categorías,
-                       descripción, ruta del video ("fuente", dentro de la carpeta Portfolio)
-                       y "poster_t" (segundo del video que se usa como portada).
-                       "destacado": true lo pone primero en la grilla.
-  src/                 Estilos (css), comportamiento (js) e imágenes (img: logo, favicon).
-  media/               Videos ya preparados para la web (los genera tools/media.py).
-  tools/media.py       Prepara los videos: versión web (menos de 20 MB), preview de 6 s y portada.
-  build.py             Arma la web completa en dist/.
-  dist/                La web lista para subir.
+La web se publica sola: cada cambio que se sube al repositorio de GitHub
+(andygarciaediciondevideo-cmd/ruwa-web) lo toma Cloudflare Pages (proyecto
+"ruwa-web"), corre "python3 build.py" y publica la carpeta dist/.
 
-Necesitás tener instalados
-  Python 3   (python.org)
-  ffmpeg     (ffmpeg.org; que el comando ffmpeg funcione en la terminal)
+Páginas
+  /                      inicio (showreel, destacados, servicios, clientes)
+  /trabajos/             todos los videos, con filtros
+  /trabajos/<slug>/      una página por video con su descripción
+  /grafica/              proyectos de diseño gráfico
+  /grafica/<slug>/       una página por proyecto con su galería
+  /servicios/  /packs/  /contacto/
 
-Sumar un trabajo nuevo
-  1. Copiá el video dentro de E:\CLAUDE ANDY\Ruwa\Portfolio (en la carpeta del cliente).
-  2. Agregá un bloque en data/trabajos.json, copiando uno existente. Ejemplo:
-       {
-         "slug": "cliente-nombre-del-video",
-         "titulo": "Nombre del video",
-         "cliente": "Cliente",
-         "categorias": ["Video", "Motion"],
-         "descripcion": "Qué hicimos, en una línea.",
-         "fuente": "Cliente/Videos/archivo.mp4",
-         "poster_t": 5,
-         "destacado": false
-       }
-     El slug va en minúsculas, sin espacios ni acentos. Categorías posibles:
-     Video, Motion, Diseño, Eventos, Redes (o una nueva: se crea su filtro solo).
-  3. En una terminal, dentro de esta carpeta:
-       python tools/media.py "E:\CLAUDE ANDY\Ruwa\Portfolio"
-       python build.py
-  4. Subí la carpeta dist/ a Cloudflare Pages (abajo).
+Dónde se cambia cada cosa
+  data/site.json      textos generales, servicios, pasos, packs, contacto
+  data/trabajos.json  videos: título, cliente, categorías, descripción,
+                      texto largo, "hicimos", destacado, vertical
+  data/grafica.json   proyectos de gráfica: lo mismo + lista de imágenes
 
-Cambiar textos
-  Editá data/site.json y corré:  python build.py
+Agregar un video
+  1. Sumar una entrada en data/trabajos.json con "fuente" (ruta dentro del Portfolio)
+  2. python tools/media.py "E:\CLAUDE ANDY\Ruwa\Portfolio"
+  3. Subir los cambios a GitHub
 
-Cambiar una portada
-  Cambiá "poster_t" en data/trabajos.json, borrá media/<slug>.jpg y corré los dos comandos.
+Agregar un proyecto de gráfica
+  1. Sumar una entrada en data/grafica.json con "fuentes" (rutas de las imágenes)
+  2. python tools/grafica.py "E:\CLAUDE ANDY\Ruwa\Portfolio"   (necesita: pip install pillow)
+  3. Subir los cambios a GitHub
 
-Publicar en Cloudflare Pages
-  Opción A, desde la web (sin instalar nada):
-    1. dash.cloudflare.com > Workers & Pages > Create > Pages > Upload assets.
-    2. Nombre del proyecto: ruwa. Arrastrá el contenido de la carpeta dist/.
-    3. Para actualizar: en el proyecto, "Create deployment" y volvés a subir dist/.
-  Opción B, con la terminal (necesita Node.js):
-       npx wrangler pages deploy dist --project-name ruwa
-  Para usar tu dominio: en el proyecto > Custom domains. Cuando lo tengas,
-  ponelo en "dominio" de data/site.json (ej. "https://ruwa.com.ar") y volvé a generar.
-
-Límite de Cloudflare Pages: 25 MB por archivo. media.py deja cada video por debajo de 20 MB.
+Probar en la compu antes de subir: python build.py y abrir dist/index.html

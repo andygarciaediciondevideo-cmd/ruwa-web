@@ -1,0 +1,83 @@
+{
+ "fuentes": [
+  "Sports Play/Carrousel/Sports Play Esp v1.jpg",
+  "Sports Play/Carrousel/Carrousel 3 Linkedin 2.jpg",
+  "Sports Play/Carrousel/Sports Play v2 Esp.jpg",
+  "Sports Play/Carrousel/Sports Play v3 Esp.jpg",
+  "Sports Play/Carrousel/Sports Play v4 Esp.jpg",
+  "Sports Play/Carrousel/Carrousel 3 Linkedin 1.jpg",
+  "Sports Play/Carrousel/Carrousel 3 Linkedin 3.jpg",
+  "Sports Play/Imagenes/Sports Play Linkedin.png",
+  "Sports Play/Imagenes/Header Sports Play Esp Gift Card.jpg",
+  "Sports Play/Carrousel/Sports Play Linkedin- Por - Opcion 2.jpg",
+  "Sports Play/Carrousel/Sports Play Linkedin- Por - Opcion 3.jpg"
+ ],
+ "imagenes": [
+  {
+   "img": "01.webp",
+   "thumb": "01-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "02.webp",
+   "thumb": "02-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "03.webp",
+   "thumb": "03-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "04.webp",
+   "thumb": "04-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "05.webp",
+   "thumb": "05-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "06.webp",
+   "thumb": "06-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "07.webp",
+   "thumb": "07-t.webp",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "08.webp",
+   "thumb": "08-t.webp",
+   "w": 1800,
+   "h": 1125
+  },
+  {
+   "img": "09.webp",
+   "thumb": "09-t.webp",
+   "w": 1527,
+   "h": 648
+  },
+  {
+   "img": "10.webp",
+   "thumb": "10-t.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "img": "11.webp",
+   "thumb": "11-t.webp",
+   "w": 1080,
+   "h": 1350
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "fuentes": [
+  "Edenred/Imagenes/FOTO 4.jpg",
+  "Edenred/Imagenes/ejemplo.jpg",
+  "Edenred/Imagenes/ejemplo 2.jpg"
+ ],
+ "imagenes": [
+  {
+   "img": "01.webp",
+   "thumb": "01-t.webp",
+   "w": 1800,
+   "h": 1355
+  },
+  {
+   "img": "02.webp",
+   "thumb": "02-t.webp",
+   "w": 1800,
+   "h": 1013
+  },
+  {
+   "img": "03.webp",
+   "thumb": "03-t.webp",
+   "w": 1800,
+   "h": 1013
+  }
+ ]
+}

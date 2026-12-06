@@ -10,7 +10,14 @@
     "descripcion": "Pieza de lanzamiento animada para presentar la plataforma de premios.",
     "fuente": "GO/Videos/Rewards-es-16x9.mp4",
     "poster_t": 3,
-    "destacado": true
+    "destacado": true,
+    "texto": "Una pieza animada para lanzar la plataforma de premios: la interfaz se arma en pantalla y cada beneficio aparece con su propio movimiento, para que se entienda el producto sin explicarlo.",
+    "hicimos": [
+      "Guion",
+      "Motion",
+      "Animación de interfaz"
+    ],
+    "vertical": false
   },
   {
     "slug": "gointegro-calendar",
@@ -23,7 +30,14 @@
     "descripcion": "Edición y motion para presentar cada función del calendario.",
     "fuente": "GO/Videos/Calendar-es-16x9.mp4",
     "poster_t": 6,
-    "destacado": true
+    "destacado": true,
+    "texto": "Recorremos el calendario función por función. Edición con ritmo y motion sobre la interfaz para mostrar cómo se organiza el día a día del equipo.",
+    "hicimos": [
+      "Edición",
+      "Motion",
+      "Animación de interfaz"
+    ],
+    "vertical": false
   },
   {
     "slug": "gointegro-reconocimientos",
@@ -36,7 +50,14 @@
     "descripcion": "Relato, edición y motion para explicar el producto de punta a punta.",
     "fuente": "GO/Videos/3-prueba-efectos-v2-es-16x9.mp4",
     "poster_t": 2,
-    "destacado": false
+    "destacado": false,
+    "texto": "Un video que cuenta el producto de punta a punta: desde por qué reconocer al equipo hasta cómo se hace en la plataforma, con relato, edición y motion.",
+    "hicimos": [
+      "Guion",
+      "Edición",
+      "Motion"
+    ],
+    "vertical": false
   },
   {
     "slug": "gointegro-recibos",
@@ -48,7 +69,14 @@
     "descripcion": "Un video para contar el paso del recibo en papel a la app.",
     "fuente": "GO/Videos/Recibos de sueldo-es-16x9.mp4",
     "poster_t": 12,
-    "destacado": false
+    "destacado": false,
+    "texto": "La historia del recibo en papel que pasa a la app: un relato corto, con edición y animaciones que muestran el cambio en pocos segundos.",
+    "hicimos": [
+      "Guion",
+      "Edición",
+      "Motion"
+    ],
+    "vertical": false
   },
   {
     "slug": "gointegro-vacaciones",
@@ -60,7 +88,14 @@
     "descripcion": "Vacaciones y licencias contadas como una historia en 30 segundos.",
     "fuente": "GO/Videos/Vacaciones-es-16x9.mp4",
     "poster_t": 5,
-    "destacado": false
+    "destacado": false,
+    "texto": "Pedir vacaciones y licencias, contado como una historia de 30 segundos. Edición y motion para que el proceso se vea simple.",
+    "hicimos": [
+      "Guion",
+      "Edición",
+      "Motion"
+    ],
+    "vertical": false
   },
   {
     "slug": "gointegro-news",
@@ -73,7 +108,14 @@
     "descripcion": "Lanzamiento en versiones horizontal y vertical para cada canal.",
     "fuente": "GO/Videos/news-app-es-16x9-sin-titulos.mp4",
     "poster_t": 8,
-    "destacado": false
+    "destacado": false,
+    "texto": "Lanzamiento de la app de noticias internas, con versiones horizontal y vertical para que cada canal tenga su formato.",
+    "hicimos": [
+      "Motion",
+      "Versiones por formato",
+      "Redes"
+    ],
+    "vertical": false
   },
   {
     "slug": "sports-play-lanzamiento",
@@ -87,7 +129,15 @@
     "descripcion": "Video vertical de lanzamiento: gamification, comunicación y premios en un solo relato.",
     "fuente": "Sports Play/Videos/Video Sports Play Esp.mp4",
     "poster_t": 8,
-    "destacado": true
+    "destacado": true,
+    "texto": "Pensado para el celular: en menos de dos minutos presenta la app, cómo se juega durante el Mundial y qué se gana, con la estética de estadio de toda la campaña.",
+    "hicimos": [
+      "Guion",
+      "Motion",
+      "Diseño",
+      "Formato vertical"
+    ],
+    "vertical": true
   },
   {
     "slug": "sports-play-podio",
@@ -100,7 +150,14 @@
     "descripcion": "Tutorial en pantalla para explicar cómo jugar, paso a paso.",
     "fuente": "Sports Play/Videos/Video Sports Play Podio.mp4",
     "poster_t": 7,
-    "destacado": false
+    "destacado": false,
+    "texto": "Un tutorial en pantalla que explica cómo jugar paso a paso, con motion sobre la app para guiar la mirada.",
+    "hicimos": [
+      "Edición",
+      "Motion",
+      "Tutorial"
+    ],
+    "vertical": false
   },
   {
     "slug": "edenred-colombia",
@@ -113,7 +170,14 @@
     "descripcion": "Edición y motion para presentar las tarjetas y la plataforma en Colombia.",
     "fuente": "Edenred/Videos/GOintegro Edenred Colombia.mp4",
     "poster_t": 40,
-    "destacado": true
+    "destacado": true,
+    "texto": "Presentación de las tarjetas y la plataforma de Edenred en Colombia, con escenas por tipo de beneficio y motion para mostrar cada solución.",
+    "hicimos": [
+      "Edición",
+      "Motion",
+      "Escenas"
+    ],
+    "vertical": false
   },
   {
     "slug": "uncharted-4",
@@ -126,7 +190,13 @@
     "descripcion": "Cámara y edición de video del evento de lanzamiento.",
     "fuente": "Reel 1/Cámara y edición de video, Lanzamiento Uncharted 4 (720p_30fps_H264-192kbit_AAC).mp4",
     "poster_t": 16,
-    "destacado": true
+    "destacado": true,
+    "texto": "Cámara y edición del evento de lanzamiento de Uncharted 4: el clima de la noche, el público y la marca en un resumen.",
+    "hicimos": [
+      "Cámara",
+      "Edición"
+    ],
+    "vertical": false
   },
   {
     "slug": "comic-con-2018",
@@ -139,7 +209,14 @@
     "descripcion": "Cobertura en video de la convención: stands, invitados y público.",
     "fuente": "Reel 1/Comic Con Mayo 2018 (1080p_60fps_H264-128kbit_AAC).mp4",
     "poster_t": 53,
-    "destacado": false
+    "destacado": false,
+    "texto": "Cobertura de la Comic Con 2018: stands, invitados y público, editados en un resumen con ritmo.",
+    "hicimos": [
+      "Cámara",
+      "Edición",
+      "Cobertura"
+    ],
+    "vertical": false
   },
   {
     "slug": "hyperx",
@@ -152,6 +229,12 @@
     "descripcion": "Video de presentación de productos con motion y ritmo de lanzamiento.",
     "fuente": "Reel 1/Presentacion de productos Hyperx (1080p_30fps_H264-128kbit_AAC).mp4",
     "poster_t": 27,
-    "destacado": false
+    "destacado": false,
+    "texto": "Presentación de productos HyperX con motion y ritmo de lanzamiento, para mostrar cada producto con su fuerza.",
+    "hicimos": [
+      "Edición",
+      "Motion"
+    ],
+    "vertical": false
   }
 ]

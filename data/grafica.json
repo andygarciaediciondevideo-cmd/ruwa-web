@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "sports-play-mundial",
+    "titulo": "Campaña Mundial 2026",
+    "cliente": "Sports Play",
+    "categorias": ["Key visual", "Redes"],
+    "descripcion": "Key visuals y posteos para lanzar la app de pronósticos del Mundial en empresas.",
+    "texto": "Armamos la línea visual de la campaña: estadio, pelota y la app en primer plano, con la promo de la Gift Card como gancho. A partir de un mismo key visual salieron los posteos para LinkedIn e Instagram, el header de mailing y las versiones en portugués.",
+    "hicimos": ["Key visual", "Posteos", "Header", "Adaptaciones a portugués"],
+    "fuentes": [
+      "Sports Play/Carrousel/Sports Play Esp v1.jpg",
+      "Sports Play/Carrousel/Carrousel 3 Linkedin 2.jpg",
+      "Sports Play/Carrousel/Sports Play v2 Esp.jpg",
+      "Sports Play/Carrousel/Sports Play v3 Esp.jpg",
+      "Sports Play/Carrousel/Sports Play v4 Esp.jpg",
+      "Sports Play/Carrousel/Carrousel 3 Linkedin 1.jpg",
+      "Sports Play/Carrousel/Carrousel 3 Linkedin 3.jpg",
+      "Sports Play/Imagenes/Sports Play Linkedin.png",
+      "Sports Play/Imagenes/Header Sports Play Esp Gift Card.jpg",
+      "Sports Play/Carrousel/Sports Play Linkedin- Por - Opcion 2.jpg",
+      "Sports Play/Carrousel/Sports Play Linkedin- Por - Opcion 3.jpg"
+    ],
+    "destacado": true
+  },
+  {
+    "slug": "sports-play-carrusel",
+    "titulo": "Carrusel de producto",
+    "cliente": "Sports Play",
+    "categorias": ["Redes"],
+    "descripcion": "Un carrusel de cinco placas para explicar la app y sus beneficios.",
+    "texto": "Cinco placas que cuentan el producto en orden: la propuesta, las dos apps, las funcionalidades, los beneficios para la organización y los premios. Mockups reales de la plataforma sobre el universo visual de la campaña.",
+    "hicimos": ["Guion del carrusel", "Diseño", "Mockups"],
+    "fuentes": [
+      "Sports Play/Carrousel/Carrousel Esp 1.jpg",
+      "Sports Play/Carrousel/Carrousel Esp 2.jpg",
+      "Sports Play/Carrousel/Carrousel Esp 3.jpg",
+      "Sports Play/Carrousel/Carrousel Esp 4.jpg",
+      "Sports Play/Carrousel/Carrousel Esp 5.jpg"
+    ],
+    "destacado": true
+  },
+  {
+    "slug": "sports-play-historias",
+    "titulo": "Historias",
+    "cliente": "Sports Play",
+    "categorias": ["Redes"],
+    "descripcion": "Historias verticales semana a semana durante la campaña.",
+    "texto": "Una serie de historias para Instagram que acompañó la campaña semana a semana, con la misma estética de estadio y un mensaje distinto en cada placa.",
+    "hicimos": ["Diseño", "Formato vertical"],
+    "fuentes": [
+      "Sports Play/Historias/Semana 1 Instagram Esp V1.jpg",
+      "Sports Play/Historias/Semana 1 Instagram Esp V2.jpg",
+      "Sports Play/Historias/Semana 1 Instagram Esp V3.jpg",
+      "Sports Play/Historias/Semana 1 Instagram Esp V4.jpg",
+      "Sports Play/Historias/Semana 2 Instagram Esp V1.jpg",
+      "Sports Play/Historias/Sports Play Historia 3 Esp.jpg",
+      "Sports Play/Historias/Portada Video SPORTS.jpg",
+      "Sports Play/Imagenes/Video Semana 3 Esp 4.jpg"
+    ],
+    "destacado": false
+  },
+  {
+    "slug": "edenred-ecards",
+    "titulo": "E-cards de reconocimiento",
+    "cliente": "Edenred",
+    "categorias": ["Diseño"],
+    "descripcion": "Tarjetas digitales para reconocer a los equipos, una por valor.",
+    "texto": "Una familia de e-cards con un color por valor y un mismo sistema: foto, ilustración de fondo y título grande. Pensadas para enviarse desde la plataforma.",
+    "hicimos": ["Diseño", "Sistema visual"],
+    "fuentes": [
+      "Edenred/Imagenes/Ecard-Amazing.png",
+      "Edenred/Imagenes/Ecard-Happiness.png",
+      "Edenred/Imagenes/Ecard-Inspiring.png",
+      "Edenred/Imagenes/Ecard-Thank You.png"
+    ],
+    "destacado": true
+  },
+  {
+    "slug": "edenred-stand",
+    "titulo": "Stand",
+    "cliente": "Edenred",
+    "categorias": ["Eventos", "Diseño"],
+    "descripcion": "Gráfica y renders del stand para la feria.",
+    "texto": "Diseñamos la gráfica del stand y la presentamos en renders antes de producirlo, para ver cómo se iba a vivir la marca en el espacio.",
+    "hicimos": ["Gráfica de stand", "Renders"],
+    "fuentes": [
+      "Edenred/Imagenes/FOTO 4.jpg",
+      "Edenred/Imagenes/ejemplo.jpg",
+      "Edenred/Imagenes/ejemplo 2.jpg"
+    ],
+    "destacado": false
+  },
+  {
+    "slug": "edenred-tarjetas",
+    "titulo": "Tarjetas Benefits",
+    "cliente": "Edenred",
+    "categorias": ["Diseño"],
+    "descripcion": "Diseño de las tarjetas de beneficios, una por categoría.",
+    "texto": "Una línea de tarjetas con un color suave y un ícono para cada beneficio: regalo, alimenticio, dotación y auto.",
+    "hicimos": ["Diseño", "Iconografía"],
+    "fuentes": [
+      "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-03.png",
+      "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-04.png",
+      "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-05.png",
+      "Edenred/Imagenes/TarjetasBenefits_PropEdenred_2024-06.png"
+    ],
+    "destacado": false
+  }
+]
